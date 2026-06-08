@@ -393,13 +393,7 @@ flutter pub get
 flutter run
 ```
 
----
 
-## Como apresentar o projeto
-
-Uma explicação simples para a apresentação:
-
-> Este projeto é um aplicativo Flutter chamado Biblioteca ADS. Ele foi criado para ajudar estudantes de tecnologia a encontrar livros e referências de estudo. O aplicativo usa a API REST da Open Library para buscar livros, mostra os resultados em cards, permite abrir uma tela de detalhes com passagem de parâmetro e salva favoritos localmente usando shared_preferences. A navegação é feita por BottomNavigationBar e Drawer, e o projeto também possui componentes reutilizáveis, tela com estado, tratamento de erro e animação.
 
 ---
 
@@ -416,64 +410,4 @@ Uma explicação simples para a apresentação:
 9. O usuário pode adicionar ou remover o livro dos favoritos.
 10. Os favoritos são salvos localmente com `shared_preferences`.
 
----
 
-## Possíveis melhorias futuras
-
-- Criar filtros por autor, ano ou categoria.
-- Adicionar modo escuro.
-- Criar tela de histórico de buscas.
-- Permitir ordenação dos resultados.
-- Melhorar o tratamento de falhas ao carregar favoritos.
-- Criar testes automatizados.
-- Adicionar imagens e identidade visual própria para o aplicativo.
-
----
-
-## Observações para envio ao GitHub
-
-Antes de enviar para o GitHub, recomenda-se não subir pastas geradas automaticamente, como:
-
-```text
-build/
-.dart_tool/
-```
-
-Essas pastas são criadas pelo Flutter durante a execução do projeto e não precisam estar no repositório.
-
-O ideal é subir principalmente:
-
-```text
-lib/
-android/
-ios/
-web/
-linux/
-macos/
-windows/
-pubspec.yaml
-pubspec.lock
-README.md
-.gitignore
-analysis_options.yaml
-```
-
----
-
-## Autor(es)
-
-Inserir aqui o nome completo dos integrantes do grupo.
-
-Exemplo:
-
-```text
-Nome do integrante 1
-Nome do integrante 2
-Nome do integrante 3
-```
-
----
-
-## Licença
-
-Projeto acadêmico desenvolvido para fins educacionais.
